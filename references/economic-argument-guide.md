@@ -2,6 +2,16 @@
 
 This guide is a **new synthesis**, not copied source text. Read it when writing Introduction, Results, Discussion, Conclusions, or performing the independent economics referee gate. Preserve the approved research design.
 
+## v2.5 cross-section extension: Discussion and Conclusions jobs
+
+A Discussion paragraph should **begin with a specific observed finding**, then compare a verified source's economic explanation, a plausible competing account and the precise data/design boundary. Avoid an unordered list of generic mechanisms and do not treat externally identified associations/effects as effects identified in the present sample. Give direct economic interpretation first; state a limitation once where it changes the claim, not reflexively after every sentence. The Results chapter should already contain the core magnitudes; do not duplicate its whole table in Discussion. In Conclusions, synthesize the answers to the manuscript's core questions, state incremental economic knowledge and one materially important implication/boundary. Do not reopen model definitions, source-vintage history or a policy list. Concision follows from section responsibilities, not a rigid word count or exact three-paragraph template. For traceability load `manuscript-architecture-and-section-boundaries.md` on full-paper tasks.
+
+## rc2. Findings-first economic explanation and conclusion control
+
+**Discussion drafting order:** name an actual source-verified finding from this study—preferably a meaningful *pair, group or time contrast*—and pose the economic question it creates. Only then compare verified analogous external studies and alternative mechanisms. Do not begin with a generic taxonomy of "structure, technology, energy and demographics" detached from the reported result. Do not infer a local causal mechanism from that external evidence. The objective is an informative interpretation, not an artificial requirement to cite every sentence.
+
+**Conclusions compression pass:** after drafting, mark each sentence `ANSWER` (direct empirical response), `SYNTHESIS` (incremental learning), `IMPLICATION` (proportionate consequence), `BOUNDARY` (essential qualification), or `MOVED` (methods, publication vintage, source audit, sensitivity catalog, repeated Results). Remove/move `MOVED` when it is not necessary to understand the final answer. Do not set a fixed three-paragraph or 300-word requirement for other article types; the publication's section structure and user's editorial choice govern. A strong conclusion can be short without omitting the central economic result. If a fact is repeated from Results, its job should now be synthesis rather than retelling a table.
+
 ## A. Choose the correct kind of economic question
 
 1. **What is happening?** Measurement/description: how did city carbon intensity, dispersion or decoupling evolve?

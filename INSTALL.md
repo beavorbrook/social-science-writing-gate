@@ -1,20 +1,22 @@
-# Install and pilot validation — v2.4.0-rc2
+# Install and controlled pilot — v2.5.0-rc4
 
-**Unreleased release candidate for planned v2.4.0. This is an isolated candidate, not a GitHub update or an instruction to overwrite stable v2.3.0.** Keep the existing approved manuscript and Skills untouched. The archive top-level directory is `social-science-writing-gate/` and contains `SKILL.md` and all referenced local guides.
+Current rc4 delta: see Contribution scope in the Introduction guide; the rc3 table-comparison guidance is retained. Prior release notes below describe inherited material.
 
-## Safest local test
+**Unreleased candidate.** This is an isolated, explicitly invoked Skill. It must not overwrite the published stable version or current installed Skill, and does not touch the v3.1 manuscript, existing empirical scripts, GitHub or ACP configuration.
 
-1. Record the active Skill location/version and its SHA-256 file inventory. Back up any local customizations.
-2. Extract the ZIP into a separate project test folder, e.g. `skill_candidate_v2.4.0-rc2/social-science-writing-gate/`.
-3. In the Codex pilot instructions, explicitly load `skill_candidate_v2.4.0-rc2/social-science-writing-gate/SKILL.md` and `references/data-empirical-framework-guide.md`. Do **not** rely on automatic discovery of a noninstalled candidate.
-4. Verify all 10 Markdown files and confirm the three pre-existing `references/economic-argument-guide.md`, `references/results-economic-comparison-guide.md` and `references/introduction-literature-argument-guide.md` guides remain unchanged in content. Check all seven upstream Skills remain installed; do not reinstall or replace them.
-5. Conduct a separate, protected Section 3 A/B evaluation with real Cursor ACP, preserving the stable 2.3.0 Skill, the approved manuscript and all results. Return `DATA_METHODS_EXPOSITION`, `SCIENTIFIC_INTEGRITY`, `SOURCE_METHOD_MATCH`, and genuine ACP verification; keep the formal literature validator in its independent status.
-6. If the pilot loses essential definitions, sources, formulae, reproducibility or Results links, mark HOLD even when the prose becomes shorter. Do not merge or publish the candidate without author approval.
+## Inspect and load safely
 
-## Permanent installation after a future author decision
+1. Keep the original `social-science-writing-gate-v2.4.0-rc2.zip` intact and record the currently installed `SKILL.md` path, version and SHA-256 hashes.
+2. Extract this archive into an isolated testing directory (e.g., `skill_candidate_v2.5.0-rc4/social-science-writing-gate/`). The archive intentionally uses the same **root directory name** as prior Skills; never extract both candidates to the same parent folder.
+3. Ask Codex explicitly to read `skill_candidate_v2.5.0-rc4/social-science-writing-gate/SKILL.md`. For full-paper work also read `references/manuscript-architecture-and-section-boundaries.md`. For single-section tasks, only load the relevant one-section guide. The test cannot rely on automatic discovery of an uninstalled Skill.
+4. Check that the seven upstream Skills and two JMU references remain unchanged; this archive does not include/install any upstream dependency.
+5. Run the controlled A/B described in `VALIDATION_PLAN.md` using a frozen historical manuscript and separate write directories, without exposing the final approved manuscript to either writer.
+6. Use genuine Cursor ACP only if the existing local connection succeeds. Record actual independent session evidence and final limitations; do not claim ACP PASS otherwise.
 
-Only after acceptance: use a versioned backup and update the *one* intended active Skill folder. No duplicate active variants and no automatic modification of `econ-write`, other original skills or literature-validator code. Current official stable source: https://github.com/beavorbrook/social-science-writing-gate (v2.3.0).
+## Expected files and rollback
 
-## Rollback
+Expected: `SKILL.md`, five preexisting reference guides, one **new** cross-section reference guide, `README.md`, `CHANGELOG.md`, `REFERENCES_AND_SKILLS.md`, `INSTALL.md`, `VALIDATION_PLAN.md`. Rollback is simply to remove the isolated test folder. No installed Skill should have been changed.
 
-The entire test lives outside the active Skill directory. Deleting the isolated candidate restores the status quo; no rollback of paper files or GitHub is needed.
+## Release policy
+
+A/B and one non-carbon transfer test must pass factual integrity, appropriate explanatory depth, section boundaries, paper-level closure, and citation/source gates before **recommending** stable release. Do not install, open PRs, merge, publish or tag a release without the author's separate explicit approval.

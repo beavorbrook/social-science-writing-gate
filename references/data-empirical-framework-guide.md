@@ -8,6 +8,18 @@
 
 Apply this guide when creating or substantively revising Data, Variables, Study Area, Measurement, Empirical Strategy, Empirical Framework, Model Specification, or a closely equivalent methods section. Use the existing paper's headings and journal requirements; do not force a five-subsection skeleton onto every study. In particular, a user-requested deletion of a standalone robustness subsection does **not** authorize deletion of essential robustness definitions or results.
 
+## v2.5 cross-section extension: economic motivation and handoff
+
+Use the paper's actual research questions to introduce each measurement: **economic phenomenon/question → why this measure is informative → necessary data and display formula → correct interpretation and evidence boundary → where its results appear**. Preserve the author's approved computations, source-method citations and material classification boundaries. Separate (i) manuscript-level economic definitions and consequential assumptions, (ii) locatable replication rules, and (iii) internal data-vintage/QA records. Repeated source histories and software implementation belong outside the main narrative unless they affect an economic judgment. When a previously approved Figure moves to Data, explain its descriptive purpose without prematurely writing the Results discussion.
+
+Generic Skills must not impose the Zhejiang paper's EDGAR, LMDI, Tapio, city count, thresholds or real-GDP computation on different designs. Use `manuscript-architecture-and-section-boundaries.md` only for cross-section consistency or unclear section roles.
+
+## rc2. Prevent technical-vintage language from returning after a rewrite
+
+Before writing this section, list one **canonical reader-facing name** for each constructed quantity (e.g., `real GDP` once its price basis is defined); identify the single point where its calculation, units and reference year must be explained. A reconstructed computational route is not the variable's repeated economic name. Distinguish **reference-year currency levels** from an **index set to 100**. Move publication-vintage caveats, software options and per-city source exceptions to replication unless they change interpretation of a displayed result. Main equations should be reader-legible, with explicit domain/arguments (e.g., quantiles of the observed cross-section, rather than an ambiguous scalar) and references to what their computed values mean. Use display equations when they materially improve readability; avoid arbitrary format quotas.
+
+Match the **author-specified section structure**. Do not add an independent sensitivity section merely because a historical draft had one or because a generic guide discusses robustness. Preserve the author's approved placement; if it would hinder reproducibility, flag the tradeoff for approval rather than silently moving results. Tables should inform economic readers—do not preserve an audit-only `Role` or `Source basis` column when the requested final table is explicitly a concise variables/units/sources table.
+
 ## 1. Freeze a compact Data–Method–Meaning ledger before editing
 
 For each important empirical object, record only what is needed to keep the manuscript and references aligned:

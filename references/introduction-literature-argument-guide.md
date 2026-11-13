@@ -2,6 +2,26 @@
 
 **Purpose.** Help an economics or environmental-economics manuscript pose a consequential answerable economic question, state its actual marginal contribution, and synthesize source-verified prior empirical findings. This is a **writing/independent-review reference**, not an econometric prescription, additional dependency, or replacement for the installed official literature validators. Use with existing `SKILL.md` and the approved manuscript.
 
+## v2.5 cross-section extension: closest-literature chain and contribution handoff
+
+Before editing an Introduction, inspect the actual approved Results and Conclusions: do they answer the question being promised? Use a *closest-studies comparison* with each study's substantive finding, object, period, measurement boundary, design and what remains unanswered. Synthesize agreements and substantive differences **before** claiming a gap; a later study period, smaller geography or combination of established methods alone is not a knowledge contribution. Begin from a concrete economic phenomenon when appropriate, and close the Introduction primarily with incremental understanding, brief design and an optional roadmap. A restrained key-result preview is allowed by author/journal preference; never require a fixed number of paragraphs or ban all results from Introduction.
+
+For descriptive/accounting designs, frame Hn, when used, as open, economically motivated expectations rather than hindsight descriptions of observed results. Do not turn diagnostic sensitivity into an independent numbered hypothesis. Check that the literature question is measured in Methods and answered in Results. For the detailed whole-paper chain, conditionally load `manuscript-architecture-and-section-boundaries.md`.
+
+## rc2. Source-table fidelity before literature synthesis
+
+When an external empirical finding is important enough to support the research gap, hypothesis, or economic interpretation, create a **compact source result card** *before drafting that passage*: bibliographic identity; study unit/period/outcome; table or figure locator; specification/column; coefficient direction, uncertainty/significance or classification; source author's interpretation; limitations for transfer. An author's abstract can compress distinct interactions or model columns; if it conflicts with the main result table, never repeat the abstract as though all specifications agree. Say "in model/specification ..." where verified, or report the unresolved source disagreement without selecting a winner by guesswork. In convergence work, check the paper's stated sign criterion and the actual estimates/standard errors at each quantile before claiming convergence/divergence. In interactions, distinguish **which interaction variable**, main effect and model specification before reporting sign/significance.
+
+Keep result cards outside the main narrative; write a comparative economic paragraph, not a table transcription. This does not require reading every table in every background citation—prioritize *pivotal and contested* claims. Missing full text is a traceable limitation, not license to claim verification. A second reviewer must examine the original source independently, not only the writer's card.
+
+## Select the predecessor that actually bears on the contribution
+
+Before drafting the contribution passage, compare the most plausible predecessor with its strongest alternative along three axes: the economic question and outcome, population and time horizon, and what the evidence can resolve. Use the source's own finding at a pinpoint locator. A close setting makes a study worth checking; similar geography or use of the same estimator alone does not settle the choice. If a same-population study is passed over, record why another comparison is more informative. Keep this short selection note off the page.
+
+In the contribution passage put the nearest finding beside the question the present evidence adds. Name the study at the claim it supports, explain which comparison differs, and why that difference changes what a reader can judge. When the packet contains only partial analogues, say how the closest one differs and narrow the claim. Novel data years, a list of methods or an unsupported assertion of priority do not supply the increment.
+
+**Contribution scope.** Before drafting, distinguish three things in your notes: the outcome the closest study actually measured (and in whom), the outcome recorded in the present data (using its definition, unit and observation window), and the broader economic question this comparison can inform. In the paragraph, tie each outcome to its own study and phrase the broader implication at the strength the design supports. When the motivating question is more specific or more ambitious than the recorded outcome, use the variable definition for the finding and the broader term for its relevance. Write this naturally; the three distinctions need not take three sentences.
+
 ## 1. Establish the economic object before drafting
 
 Freeze a compact **Question–Answer–Contribution map**:

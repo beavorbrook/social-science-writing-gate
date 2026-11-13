@@ -2,6 +2,20 @@
 
 This file operationalizes original synthesized review procedures. It is **not** a verbatim copy of third-party skills or writing guides. Read for manuscript reviews and for changing a previous `Scientific PASS` into a two-axis science/economics acceptance decision.
 
+## v2.5 full-paper checks — layered onto existing review, not a new validator
+
+In a *whole-paper* review first build an evidence-backed RQ/Hn chain: Introduction question → closest literature and expectation (if applicable) → Data/Methods operational measure → Results table/figure and magnitude → Discussion source-grounded interpretation and rivals → Conclusion closure. Mark absent links, vague links and scientific overclaims with file lines / rendered PDF pages. Inspect full-paper canonical terminology (units, reference-year vs index, data nature, emissions scope, annual vs cumulative flow, figure-embedded labels) in source, active figure assets, table notes and PDF. Check each paragraph's main function and whether repetition actually changes function across chapters. Compare example3-style natural economic argument *only if that user-provided reference is available*, without requiring its exact section layout or causal analysis. Classify actual issues Critical/Major/Minor/Optional; do not invent issues or silently edit an audit-only manuscript.
+
+Preserve independence: Codex seals its initial report; independent Cursor uses the same frozen materials **without** that report; reconcile after both finish, and retain real ACP records. Keep editorial writing, scientific-data, source-method matching and formal literature validator statuses separate. A genuine subsequent full-text check can upgrade its own gate to PASS if evidence warrants; an unrun validator is not PASS. For detailed conditional steps consult `manuscript-architecture-and-section-boundaries.md`.
+
+## rc2. Pivotal empirical-source reconciliation and independent evidence
+
+When a claim states that another study found **convergence/divergence, a significant interaction, a causal coefficient, a mechanism, or a relative contribution**, demand the **original Results/Methods table or figure** with the exact page, specification and variable. For example, a source abstract may label an entire sector as divergent while a subset of statistically significant quantile estimates has the opposite sign; another source may call a joint effect insignificant while one specified interaction is significant in a named model. **These are patterns to check, not assertions about unseen sources or ready-made fixes.** Use direct original evidence, including table images when text extraction distorts column alignment. Record: `(claim, source locator, result/table, model/column, source-conflict status, disposition)`.
+
+Verdicts: `SUPPORTED`, `SUPPORTED_WITH_SCOPE_QUALIFICATION`, `SOURCE_INTERNAL_CONFLICT`, `MISMATCH`, `PENDING_FULL_TEXT`. A conflict can be faithfully represented using model-specific language; do not manufacture consistency or silently give abstract precedence. **Independent Cursor must inspect the original table for high-stakes assertions**, not merely copy Codex's verdict. Preserve initial reviews and subsequent corrections. A source-claim mismatch blocks **citation-content PASS** even if local data are accurate; after correcting and verifying all in-scope claims, PASS is allowed. Formal literature validator statuses and user-owned raw-data/GIS certification remain separate.
+
+For whole-manuscript review also demand the **per-section handoff notes** generated while drafting; absence is an execution issue, not necessarily evidence the text itself is bad. Check the rendered PDF for legacy embedded figure text and formulas when within the authorized editing scope; do not call frozen legacy assets a Skill regression.
+
 ## 1. Independent referee form (Codex -> Cursor via real ACP)
 
 For each major section, Cursor must provide **passage location, specific claim, observed data support, economic argument quality, source proof, revision and severity**.

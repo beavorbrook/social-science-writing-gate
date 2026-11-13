@@ -2,9 +2,23 @@
 
 This is a **Results-only**, transferable writing and review guide. Read when drafting/revising empirical Results, not automatically for Discussion. It consolidates the existing `social-science-writing-gate` principles rather than installing or copying a new Skill.
 
+## v2.5 cross-section extension: immediate meaning versus explanation
+
+Results can explain the **immediate economic meaning** of directly observed numbers (size, comparator, time frame, classification versus continuous change). It should not claim *why* an industrial, policy, technological or behavioral channel occurred without source-specific evidence and an appropriate design; transfer mechanism comparison to Discussion. Before finalizing, align each main RQ/Hn with an actual result paragraph and a table/figure, then leave a clear economic question for Discussion. Do not mechanically recount every row or copy a Discussion paragraph into Results. For whole-paper closure checks consult `manuscript-architecture-and-section-boundaries.md` as needed.
+
+## rc2. Results handoff to economic discussion
+
+For each headline finding, retain one concrete economic contrast with correctly scoped units (groups, city levels, year ranges, changes or composition of an aggregate). Interpret directly what the number says but **record the unresolved economic question** for Discussion rather than importing an unmeasured explanation now. Before finishing Results, pass a 1–2 sentence handoff to Discussion: observed contrast, economic interpretation needing external evidence, and any measurement boundary that changes the claim. This is a drafting discipline, not an additional test or paper-specific template.
+
 ## 1. Why this exists
 
 Reporting all values accurately is necessary but not sufficient. A useful empirical Results section **selects the most revealing comparable magnitudes** and turns them into clear facts about an economy. In the Zhejiang v2.0 manuscript, the agent reported Quzhou's and Shaoxing's intensity levels and percentage reductions but omitted the easily verified **between-city intensity ratio**, an especially intuitive illustration of persistent level differences. The absence is a communication gap, **not a failed calculation or an identified economic mechanism**.
+
+## Find the table comparison that distinguishes economic outcomes
+
+Read the full set of relevant rows before choosing a headline. Ask whether a similar starting condition, category, exposure or frequency accompanies materially different outcomes, or whether a comparison within strata changes the reading of an overall difference. Compare that option with a simpler aggregate, benchmark or extreme contrast. Select the one that best answers the question and briefly record the alternative in the working notes. Use a meaningful unconditional comparison if the table has no valid common basis; do not manufacture pairs or treat descriptive stratification as identification.
+
+Reconstruct the selected contrast from the named rows or columns. Keep the units, signed changes, population, observation window and denominator beside the calculation. Distinguish counts from magnitudes, rates from percentage-point differences, and component denominators from totals where relevant. In Results, give enough full-sample or group context to show what the chosen rows represent, then say which economic judgment the contrast changes. Do not repeat the same ratio as a second conclusion.
 
 ## 2. Pre-draft comparison candidates (short ledger)
 

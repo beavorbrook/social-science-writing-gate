@@ -1,15 +1,34 @@
-# Social Science Writing Gate — Economics-Enhanced v2.4.0-rc2
+# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc4
+
+Current rc4 delta: see Contribution scope in the Introduction guide; the rc3 table-comparison guidance is retained. Prior release notes below describe inherited material.
 
 An orchestration **Codex Skill** for empirical economics, environmental/energy economics, regional economics, and social-science writing. It coordinates established research Skills instead of copying all their code or documentation.
 
-## What v2.4.0-rc2 refines (unreleased release candidate)
+## What v2.5.0-rc2 changes (unreleased, not yet revalidated)
+
+- **Whole-Paper Argument Map:** Check every central research question from the motivating economic phenomenon and closest literature through method, Results, Discussion and Conclusions.
+- **Section Role Contract:** Make writing boundaries explicit without forcing a six-section template, fixed hypothesis count, or a causal design.
+- **Global terminology ledger:** Inspect real/nominal variables, equations, table notes, embedded plot text and actual rendered PDF.
+- **Evidence-sensitive argumentation:** Separate descriptive/accounting results, external explanatory studies and identified causal mechanisms; learn *rhetorical logic* from user-provided examples, not copied prose or models.
+- **Targeted revisions:** For small edits use a lightweight local role check; do not require a full manuscript rewrite or extra validator.
+- **Source-table fidelity:** Pivotal empirical claims require verification against the relevant Results table, model/interaction, and significance—not only an abstract summary; unresolved internal source conflicts remain bounded.
+- **Drafting checkpoints:** A verified finding inventory precedes source-sensitive prose; section handoffs are enforced during writing; final review does not substitute for earlier execution.
+- **Findings-first Discussion, tighter Conclusions:** Anchor interpretation in the study's observed contrasts, then compare independently verified external literature; remove technical re-audit from the conclusion.
+
+The current package is **a local candidate for controlled revalidation**. Its predecessor rc1 underwent a controlled trial that did **not** establish superiority over v2.4; rc2 has not been independently tested. Do not state that the rc1 experiment validates rc2. v2.4.0-rc2 is its archive baseline; v2.3.0 remains the published stable version until the user authorizes a release. No project manuscript, installation, GitHub repository or analytical script has been modified.
+
+See [VALIDATION_PLAN.md](VALIDATION_PLAN.md) and [INSTALL.md](INSTALL.md) for isolated A/B testing and rollback.
+
+## Retained v2.4.0-rc2 Data/Methods improvements
+
+
 
 - Separate journal Methods, a locatable replication companion and author-facing QA logs.
 - Display central formulas without needless equation renumbering.
 - Distinguish exact, analogous and framework-level source support at its actual verification depth.
 - Apply the same principles to a non-carbon econometric brief without importing accounting formulas or cutoffs.
 
-The planned stable version is v2.4.0. No stable release, installation or publication is represented by this candidate.
+No installation or publication is represented by this candidate.
 
 - **Data/Empirical Framework Exposition Check:** Put data provenance, essential equations, valid classification rules and clear economic meaning before implementation minutiae.
 - **New original guide:** [data-empirical-framework-guide.md](references/data-empirical-framework-guide.md) covers variables and units, concise data sources, Figure/Table 1 placement, source-method matching, LMDI and author-specified identities, decoupling interpretation and reproducibility boundaries.
@@ -42,6 +61,8 @@ The planned stable version is v2.4.0. No stable release, installation or publica
 ## Files
 
 - [SKILL.md](SKILL.md): Coordinating Skill and quality gates
+- [references/manuscript-architecture-and-section-boundaries.md](references/manuscript-architecture-and-section-boundaries.md): v2.5 cross-section guide
+- [VALIDATION_PLAN.md](VALIDATION_PLAN.md): isolated A/B protocol and release gate
 - [REFERENCES_AND_SKILLS.md](REFERENCES_AND_SKILLS.md): Seven original Skills and economic-writing sources
 - [references/data-empirical-framework-guide.md](references/data-empirical-framework-guide.md): v2.4 Data/Empirical Framework guide
 - [references/introduction-literature-argument-guide.md](references/introduction-literature-argument-guide.md): v2.3 Introduction/Literature/Hypotheses guide
@@ -54,4 +75,4 @@ The planned stable version is v2.4.0. No stable release, installation or publica
 
 Writing guidance is synthesized and adapted from sources acknowledged in [`REFERENCES_AND_SKILLS.md`](REFERENCES_AND_SKILLS.md). This repository does **not** bundle upstream Skills or copyrighted books. Scientific claims and references should be independently verified.
 
-**Version: 2.4.0-rc2 (unreleased candidate for planned v2.4.0; active stable remains v2.3.0)**
+**Version: 2.5.0-rc1 (unreleased local candidate; requires controlled validation; active published stable remains v2.3.0 unless independently changed)**

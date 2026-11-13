@@ -1,5 +1,33 @@
 # Changelog
 
+## v2.5.0-rc4 — isolated pilot
+
+Single behavior change: distinguish the predecessor’s measured outcome, the current measure and its broader economic relevance when writing the contribution.
+
+## v2.5.0-rc3 — isolated pilot
+
+Two behavioral changes: select and use the nearest predecessor in the contribution passage; compare candidate row contrasts with their denominators and coverage before writing Results. Other scientific and editorial rules are inherited.
+
+## v2.5.0-rc2 — Source-Table Fidelity and Draft-Time Section Control (UNRELEASED)
+
+- Revision to isolated v2.5.0-rc1 in response to its controlled v2.4 vs rc1 validation: rc1 generated a clearer conclusion and evidence boundaries but did not demonstrate overall superiority; pivotal literature descriptions still mischaracterized source tables.
+- Prioritize an original Results/table/model-specific evidence card **before drafting** empirical source claims. Distinguish interactions, specifications, quantiles, signs, standard errors, and internal source conflicts. Independent Cursor must inspect original evidence rather than endorse an abstract or Codex paraphrase.
+- Add a compact **per-section handoff checkpoint during drafting**, enforcing the author-approved structure and preventing Results/Methods overflow. No universal Chapter 3.6, hypothesis count, or conclusion length.
+- Tighten reader-facing Methods terminology, local-finding-first Discussion, and conclusion sentence-role compression without deleting valid limitations.
+- Replace the initial protocol with a fairer rc2 validation plan: equal expanded permissible sources, frozen neutral section architecture, withheld benchmark, matched old/new prompts, two independent evidence-based reviewers, targeted source-table challenge cases, and non-carbon transfer.
+- Do **not** claim rc2 has passed A/B validation, real ACP execution, installation, GitHub merge, or formal citation verification. Source-data/GIS certification remains an independent task.
+
+
+## v2.5.0-rc1 — Manuscript Architecture and Cross-Section Closure (UNRELEASED)
+
+- Built from the intact v2.4.0-rc2 archive; metadata, conditional reference loading, and workflow order upgraded without replacing the seven upstream Skills, two JMU guides or original scientific/citation gates.
+- Added one new cross-section writing reference, `references/manuscript-architecture-and-section-boundaries.md`.
+- Added paper-type-first whole-argument map, Section Role Contract, paragraph function checks, global terminology/embedded-figure audit, and RQ → evidence → economic explanation → Conclusions closure.
+- Strengthened targeted Introduction/Literature, Data/Methods, Results, Discussion/Conclusions and referee guides with small, compatible handoffs instead of universal templates.
+- Added `VALIDATION_PLAN.md`; **no A/B testing, ACP verification, stable release, GitHub update, installation or manuscript modification is claimed**.
+
+
+
 ## v2.4.0-rc2 — Unreleased release candidate for planned v2.4.0
 
 - Refined four Methods areas: manuscript/replication/audit separation, central formula displays, scoped exact/analogous/framework citations, and non-carbon design portability.

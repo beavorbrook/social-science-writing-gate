@@ -1,6 +1,8 @@
-# Social-science-writing-gate v2.4.0-rc2 — coordinated Skills and reference inventory
+# Social-science-writing-gate v2.5.0-rc4 — coordinated Skills and reference inventory
 
-Unreleased candidate for planned v2.4.0. Earlier version headings below describe retained provenance, not the current package release status.
+Current rc4 delta: see Contribution scope in the Introduction guide; the rc3 table-comparison guidance is retained. Prior release notes below describe inherited material.
+
+Unreleased local v2.5.0-rc4 candidate for controlled validation, derived from the sealed v2.5.0-rc3 candidate. Earlier headings document retained provenance, not the current package release status.
 
 This is an inventory **of dependencies and ideas cited in this Skill package**, not a claim that each upstream project is installed on the user's computer. The package includes only this coordinating Skill and original synthesis documents; it does **not** bundle the external Skills or books.
 
@@ -37,7 +39,7 @@ These are **sources of adapted writing rules**, not extra dependencies that the 
 
 ## D. Coordinating Skill and bundled original reference files
 
-- `SKILL.md` — authoritative coordinating instructions, now v2.4.0-rc2 (unreleased); retains the v2.1 mechanism-citation and v2.2 Results gates, adds Introduction/Literature/hypothesis checks.
+- `SKILL.md` — authoritative coordinating instructions, now v2.5.0-rc4 (unreleased); retains the v2.1 mechanism-citation and v2.2 Results gates, adds Introduction/Literature/hypothesis checks.
 - `references/economic-argument-guide.md` — applied argument patterns, evidence levels S1–S5 and new v2.1 citation examples.
 - `references/referee-and-source-checklist.md` — source provenance, independent referee rubric and new v2.1 source-by-claim audit.
 - `REFERENCES_AND_SKILLS.md` — this inventory.
@@ -62,6 +64,10 @@ Additional maintenance files: `INSTALL.md` and `CHANGELOG.md`.
 ## v2.4.0-rc2 — Data and Empirical Framework guide (local pilot)
 
 `references/data-empirical-framework-guide.md` is an **original synthesis** of manuscript-writing principles and the user's provided Zhejiang v2.9 Section 3.1–3.5 sample, not an additional third-party Skill or externally verified methods paper. It introduces the Source–Formula–Economic Meaning editorial check and the Cursor `DATA_METHODS_EXPOSITION` sub-review. The worked Zhejiang example is illustrative, not a prescribed model set. Data/method citations must be verified separately for the manuscript; this guide does not certify the papers cited in the user's draft.
+
+## v2.5.0-rc2 — Manuscript architecture guide and local evidence only
+
+`references/manuscript-architecture-and-section-boundaries.md` is a **new original cross-section synthesis**, not an eighth external dependency, a claim to have downloaded new literature, or a source-certification program. It adapts observed recurrent writing problems: a paper-level economic promise, the relationship of near-neighbor research, role boundaries, Hn–methods–evidence–interpretation–conclusion closure, and global terminology including text embedded in graphics. The author-provided three example papers and diagnostic report informed the proposed *rhetorical principles*, but are **not bundled**, quoted extensively, or treated as universal templates. Independent controlled A/B and transfer tests remain to be performed. See `VALIDATION_PLAN.md`.
 
 ## v2.4.0-rc2 refinement
 
