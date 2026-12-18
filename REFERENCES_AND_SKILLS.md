@@ -1,8 +1,6 @@
-# Social-science-writing-gate v2.5.0-rc6 — coordinated Skills and reference inventory
+# Social Science Writing Gate v3.0.0 — sources and dependencies
 
-The local rc6 extends [claim–evidence alignment](references/claim-evidence-alignment.md) from judging support to explaining the strongest defensible economic finding. It preserves the rc5 verdicts and earlier source, contribution and comparison rules. Older release notes document the inherited package.
-
-Unreleased local v2.5.0-rc6 candidate for controlled validation, derived from the archived local v2.5.0-rc5 candidate. Earlier headings document retained provenance, not the current package release status.
+Use [the entry point](SKILL.md) and [the installation guide](INSTALL.md). The release retains the rc6 interpretation rules. Earlier versions below indicate when material entered the project.
 
 This is an inventory **of dependencies and ideas cited in this Skill package**, not a claim that each upstream project is installed on the user's computer. The package includes only this coordinating Skill and original synthesis documents; it does **not** bundle the external Skills or books.
 
@@ -37,14 +35,15 @@ These are structural writing references, not economics mechanism data sources or
 
 These are **sources of adapted writing rules**, not extra dependencies that the package automatically installs, and their content is synthesized rather than copied wholesale.
 
-## D. Coordinating Skill and bundled original reference files
+## D. Bundled guides
 
-- `SKILL.md` — authoritative coordinating instructions, now v2.5.0-rc6 (unreleased); retains the v2.1 mechanism-citation and v2.2 Results gates, adds Introduction/Literature/hypothesis checks.
-- `references/economic-argument-guide.md` — applied argument patterns, evidence levels S1–S5 and new v2.1 citation examples.
-- `references/referee-and-source-checklist.md` — source provenance, independent referee rubric and new v2.1 source-by-claim audit.
-- `REFERENCES_AND_SKILLS.md` — this inventory.
-
-Additional maintenance files: `INSTALL.md` and `CHANGELOG.md`.
+- [Claim evidence alignment](references/claim-evidence-alignment.md)
+- [Data empirical framework guide](references/data-empirical-framework-guide.md)
+- [Economic argument guide](references/economic-argument-guide.md)
+- [Introduction literature argument guide](references/introduction-literature-argument-guide.md)
+- [Manuscript architecture and section boundaries](references/manuscript-architecture-and-section-boundaries.md)
+- [Referee and source checklist](references/referee-and-source-checklist.md)
+- [Results economic comparison guide](references/results-economic-comparison-guide.md)
 
 ## E. v2.1 principle (new)
 

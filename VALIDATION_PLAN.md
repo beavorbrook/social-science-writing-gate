@@ -1,3 +1,9 @@
+# Validation scope for v3.0.0
+
+Release packaging checks cover the version, links, archive, checksums, and unchanged rc6 rules. The precursor was tried on small fictional examples about operating costs and forecast errors. These exercises are limited. They do not establish superiority in a blinded whole-paper trial. No research files or interaction logs are needed to use this release.
+
+The following historical plans describe development and future tests. References to particular candidate versions, manuscript layouts and release decisions apply only to those trials.
+
 # v2.5.0-rc6 local validation
 
 Test a matched economic contrast and a failed model claim on a fresh topic. Check that writers recover real outcomes and offsetting components, account for counterexamples, preserve the failure, and recommend only actions the evidence supports. Verify that adverse sensitivity results are localized correctly. A small local test does not certify a general improvement or authorize release.

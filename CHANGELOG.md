@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.0.0 — Economic explanation and claim–evidence alignment
+
+This release packages the writing rules from v2.5.0-rc6. It brings the intervening candidate work to the main branch. Earlier candidate headings describe historical milestones.
+
+- Give each claim the test its wording requires. Preserve a supported observation even when an explanation fails.
+- Compare economically relevant peers. Show where differences arise, what offsets them and which choices the evidence informs.
+- Preserve source-table checks, whole-paper argument closure, section boundaries, independent review and two prose passes.
+- Update installation and release documentation. The seven reference guides and the operating rules in sections 0–11 are unchanged from rc6.
+
 ## v2.5.0-rc6 — local candidate
 
 Explain the economic contrast, measure its components, stress-test the relevant claim and connect it to a proportionate decision. Preserve supported evidence when a proposed cause fails. Use the existing argument matrix.

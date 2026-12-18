@@ -2,13 +2,13 @@
 name: social-science-writing-gate
 description: Explain economic findings through meaningful comparisons, measured components and practical implications. Match claims to evidence and review interpretation in both directions. Coordinate seven writing/research skills with whole-manuscript economic argument closure, section-role boundaries, literature synthesis, methods exposition, Results comparisons, evidence-sensitive Discussion and Conclusions, terminology consistency across figures/tables, and independent Codex–Cursor review. Adapt to descriptive, accounting, associational and causal empirical social-science manuscripts without inventing models or citations.
 metadata:
-  version: "2.5.0-rc6"
-  release-status: "unreleased local candidate for controlled A/B validation"
+  version: "3.0.0"
+  release-status: "released"
 ---
 
-# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc6
+# Social Science Writing Gate — Whole-Manuscript Economics v3.0.0
 
-**Local candidate v2.5.0-rc6.** Its use or local validation does not imply stable release or permission to publish.
+**Version 3.0.0.** For empirical economics writing and review. See [validation scope](VALIDATION_PLAN.md) and [version history](CHANGELOG.md).
 
 ## 0. Role and precedence
 
