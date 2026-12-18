@@ -1,8 +1,8 @@
-# Social-science-writing-gate v2.5.0-rc5 — coordinated Skills and reference inventory
+# Social-science-writing-gate v2.5.0-rc6 — coordinated Skills and reference inventory
 
-Current local update: [Claim–evidence alignment](references/claim-evidence-alignment.md). The rc4 predecessor and rc3 table comparisons remain in force. Older release notes document the inherited package.
+The local rc6 extends [claim–evidence alignment](references/claim-evidence-alignment.md) from judging support to explaining the strongest defensible economic finding. It preserves the rc5 verdicts and earlier source, contribution and comparison rules. Older release notes document the inherited package.
 
-Unreleased local v2.5.0-rc5 candidate for controlled validation, derived from the archived local v2.5.0-rc4 candidate. Earlier headings document retained provenance, not the current package release status.
+Unreleased local v2.5.0-rc6 candidate for controlled validation, derived from the archived local v2.5.0-rc5 candidate. Earlier headings document retained provenance, not the current package release status.
 
 This is an inventory **of dependencies and ideas cited in this Skill package**, not a claim that each upstream project is installed on the user's computer. The package includes only this coordinating Skill and original synthesis documents; it does **not** bundle the external Skills or books.
 
@@ -39,7 +39,7 @@ These are **sources of adapted writing rules**, not extra dependencies that the 
 
 ## D. Coordinating Skill and bundled original reference files
 
-- `SKILL.md` — authoritative coordinating instructions, now v2.5.0-rc5 (unreleased); retains the v2.1 mechanism-citation and v2.2 Results gates, adds Introduction/Literature/hypothesis checks.
+- `SKILL.md` — authoritative coordinating instructions, now v2.5.0-rc6 (unreleased); retains the v2.1 mechanism-citation and v2.2 Results gates, adds Introduction/Literature/hypothesis checks.
 - `references/economic-argument-guide.md` — applied argument patterns, evidence levels S1–S5 and new v2.1 citation examples.
 - `references/referee-and-source-checklist.md` — source provenance, independent referee rubric and new v2.1 source-by-claim audit.
 - `REFERENCES_AND_SKILLS.md` — this inventory.

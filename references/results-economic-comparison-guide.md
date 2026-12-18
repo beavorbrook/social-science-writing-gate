@@ -4,11 +4,11 @@ This is a **Results-only**, transferable writing and review guide. Read when dra
 
 ## Before interpreting a comparison
 
-Use [claim–evidence alignment](claim-evidence-alignment.md) before grading support. A verified observed exception or count may close the entire claim. Distinguish growth from levels and a correct ordering from error size. Keep a question for Discussion only if it follows from the paper's aims. Avoid adding a defensive final sentence about an unasked causal or population claim.
+Use [claim–evidence alignment](claim-evidence-alignment.md) before grading support. A verified observed exception or count may close the entire claim. Distinguish growth from levels and a correct ordering from error size. Apply [the economic interpretation step](claim-evidence-alignment.md#4-explain-the-economic-result-before-qualifying-it) to the chosen contrast. State what the benchmark adds and trace the gap to measured components where available. Avoid adding a defensive final sentence about an unasked causal or population claim.
 
 ## v2.5 cross-section extension: immediate meaning versus explanation
 
-Results can explain the **immediate economic meaning** of directly observed numbers (size, comparator, time frame, classification versus continuous change). It should not claim *why* an industrial, policy, technological or behavioral channel occurred without source-specific evidence and an appropriate design; transfer mechanism comparison to Discussion. Before finalizing, align each main RQ/Hn with an actual result paragraph and a table/figure, then leave a clear economic question for Discussion. Do not mechanically recount every row or copy a Discussion paragraph into Results. For whole-paper closure checks consult `manuscript-architecture-and-section-boundaries.md` as needed.
+Results can explain the **immediate economic meaning** of directly observed numbers (size, comparator, time frame, classification versus continuous change). It should not claim *why* an industrial, policy, technological or behavioral channel occurred without source-specific evidence and an appropriate design; transfer mechanism comparison to Discussion. Before finalizing, align each main RQ/Hn with an actual result paragraph and a table/figure, then carry forward only questions the Discussion addresses. Do not mechanically recount every row or copy a Discussion paragraph into Results. For whole-paper closure checks consult `manuscript-architecture-and-section-boundaries.md` as needed.
 
 ## rc2. Results handoff to economic discussion
 

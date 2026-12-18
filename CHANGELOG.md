@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.5.0-rc6 — local candidate
+
+Explain the economic contrast, measure its components, stress-test the relevant claim and connect it to a proportionate decision. Preserve supported evidence when a proposed cause fails. Use the existing argument matrix.
+
 ## v2.5.0-rc5 — local candidate
 
 Match sufficiency to the actual proposition. Separate evidence type, support, stability, and editorial acceptance. Preserve the rc4 contribution and rc3 comparison checks.

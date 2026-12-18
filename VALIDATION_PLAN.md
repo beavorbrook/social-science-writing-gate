@@ -1,3 +1,7 @@
+# v2.5.0-rc6 local validation
+
+Test a matched economic contrast and a failed model claim on a fresh topic. Check that writers recover real outcomes and offsetting components, account for counterexamples, preserve the failure, and recommend only actions the evidence supports. Verify that adverse sensitivity results are localized correctly. A small local test does not certify a general improvement or authorize release.
+
 # v2.5.0-rc5 local validation
 
 Use previously unseen cases with predeclared outcomes. Pair the same records with possibility, universality, stable association, prediction and causation claims. Include changed denominators, ties, a null result and conflicting sign/size tests. Evaluate the verdict and proposed wording for each claim. Require both retention of a supported finding and rejection of unsupported extensions. Run one independent transfer exercise outside the motivating domain. Local checks do not establish superiority over rc4 or stable release readiness.

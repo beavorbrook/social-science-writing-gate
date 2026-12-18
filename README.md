@@ -1,6 +1,6 @@
-# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc5
+# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc6
 
-Current local update: [Claim–evidence alignment](references/claim-evidence-alignment.md). The rc4 predecessor and rc3 table comparisons remain in force. Older release notes document the inherited package.
+The local rc6 extends [claim–evidence alignment](references/claim-evidence-alignment.md) from judging support to explaining the strongest defensible economic finding. It preserves the rc5 verdicts and earlier source, contribution and comparison rules. Older release notes document the inherited package.
 
 An orchestration **Codex Skill** for empirical economics, environmental/energy economics, regional economics, and social-science writing. It coordinates established research Skills instead of copying all their code or documentation.
 
