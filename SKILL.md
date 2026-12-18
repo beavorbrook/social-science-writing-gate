@@ -1,14 +1,14 @@
 ---
 name: social-science-writing-gate
-description: Orchestrate seven established writing/research skills with whole-manuscript economic argument closure, section-role boundaries, literature synthesis, methods exposition, Results comparisons, evidence-sensitive Discussion and Conclusions, terminology consistency across figures/tables, and independent Codex–Cursor review. Adapt to descriptive, accounting, associational and causal empirical social-science manuscripts without inventing models or citations.
+description: Match empirical claims to sufficient evidence. Review over-cautious or overreaching interpretations. Coordinate seven writing/research skills with whole-manuscript economic argument closure, section-role boundaries, literature synthesis, methods exposition, Results comparisons, evidence-sensitive Discussion and Conclusions, terminology consistency across figures/tables, and independent Codex–Cursor review. Adapt to descriptive, accounting, associational and causal empirical social-science manuscripts without inventing models or citations.
 metadata:
-  version: "2.5.0-rc4"
+  version: "2.5.0-rc5"
   release-status: "unreleased local candidate for controlled A/B validation"
 ---
 
-# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc4
+# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc5
 
-**Unreleased experimental candidate v2.5.0-rc4.** Load explicitly from an isolated directory for review; this package is not an instruction to install, publish or replace a stable Skill.
+**Local candidate v2.5.0-rc5.** Its use or local validation does not imply stable release or permission to publish.
 
 ## 0. Role and precedence
 
@@ -63,6 +63,14 @@ Read `references/manuscript-architecture-and-section-boundaries.md` for **whole-
 
 **Fail-close on high-salience evidence:** A confident but incorrect statement of an external paper's sign, significance, model comparison, interaction or population is an `EXTERNAL_CLAIM_HOLD` even if the prose and research-question closure are excellent. The fix is a verified, narrow source-aligned sentence, not a new model or a generic disclaimer. Editorial citation PASS is possible after actual repair/reverification; formal literature, data and GIS gates remain separate.
 
+## 1C. Claim–Evidence Alignment (rc5)
+
+Before recommending a verdict or changing claim-bearing prose, use the actual proposition as the acceptance criterion. Record the testable sentence, unit and outcome, population, period, quantifier, comparison, evidence required, observed evidence, verdict and shortest accurate wording. Extend the existing ledger or answer inline. Keep evidence type, sufficiency for this proposition and robustness across other settings separate. Apply [claim–evidence alignment](references/claim-evidence-alignment.md) to hypotheses, Results and referee decisions.
+
+A verified exception can settle a claim of possibility. A descriptive finding can be fully supported. For any qualification ask which promised inference becomes misleading if it is removed. Keep that qualification once near the relevant claim and delete defenses of unasked questions. Preserve contradictory evidence. An unanswered different question does not downgrade a supported finding.
+
+For a measured pattern or a bounded accounting comparison, mark mechanism fields inapplicable unless asserted or promised. A meaningful comparator or economic consequence can carry the interpretation. No mechanism-citation requirement arises from the observation alone. Existing citation, diagnostic and identification gates continue to govern claims that invoke them.
+
 ## 2. The mandatory ECONOMIC INTERPRETATION GATE
 
 Before drafting or revising a manuscript, and again before final PASS, produce a compact **Economic Argument Matrix**, with one row per main finding:
@@ -77,7 +85,7 @@ Before drafting or revising a manuscript, and again before final PASS, produce a
 | Observable predictions | If mechanism M operated, which **distinctive** observable X would differ from a competing mechanism? |
 | Evidence in this study | Which variables, comparisons, tables or figures support/challenge X? Distinguish accounting identity from mechanism testing. |
 | Verified external evidence | Which relevant papers report findings on M/X, and with what geography, emissions boundary, method and identification? |
-| Evidence status | Label: demonstrated in this study / descriptively consistent in this study / established only in external literature / plausible but untested / contradicted or unsupported. |
+| Evidence status | Independently judge support under §1C. Evidence provenance labels: demonstrated in this study / descriptively consistent in this study / established only in external literature / plausible but untested / contradicted or unsupported. |
 | Economic meaning | What follows for understanding adjustment, distribution, growth, constraints or trade-offs? |
 | Implication and boundary | Which conditional assessment/policy implication follows? What would require new data or causal identification? |
 
@@ -86,7 +94,7 @@ Before drafting or revising a manuscript, and again before final PASS, produce a
 ### Evidence-level language discipline
 
 - **Directly established:** “In the observed panel, ...”; report actual scope, magnitude and uncertainty/type of comparison.
-- **Study-level descriptive consistency:** “The pattern is consistent with ..., but the available variables do not isolate this channel.”
+- **Consistency with an additional proposed mechanism only:** “The pattern is consistent with ..., but the available variables do not isolate this channel.”
 - **External literature only:** “Study X links A to B in context Y; this offers a possible explanation, not a mechanism identified here.”
 - **Untested hypothesis:** “One possible account is ...; distinguishing it would require sectoral output and fuel data.”
 - **Causally identified:** reserve “causes/impact/effect of policy X” for a design and assumptions that justify them.
@@ -143,9 +151,9 @@ At least one paragraph in Discussion should compare a **mechanism or economicall
 1. Extract the proposed **economic** claim and separate a source-backed mechanism, a theoretical possibility, and a locally established fact. A paper supporting the *importance of sectoral emissions decomposition* does not automatically establish that a city's *sector mix caused* its observed intensity gap.
 2. Verify cited sources at **claim level**, using original full-text Results/Discussion or documented abstract-only evidence. Resolve DOI, author and year; make sure the cited article actually evaluates or explicitly develops that mechanism. Check for sign, heterogeneity, time coverage, sector and emission-boundary incompatibilities.
 3. For each independent key mechanism (e.g., production specialization; energy/fuel requirements and efficiency; technology diffusion; land use and demographics), seek approximately **1–2 direct supporting studies** where available. For an integrated paragraph or cluster about one channel, **1–3 complementary studies** is generally appropriate. Add more only for a genuine controversy or distinct additional claim, never to meet a quota.
-4. State **what the source supports** and **what it does not establish for the present sample**. External evidence can motivate an economic interpretation but cannot be treated as identified effects in an untested local panel. If source evidence is weak or absent, downgrade the claim to a labeled hypothesis or omit it; **do not add invented or loosely related citations**.
+4. Record both source support and limits in the evidence ledger. In prose retain the limit only when it changes the interpretation. External evidence can motivate an economic interpretation but cannot be treated as identified effects in an untested local panel. If source evidence is weak or absent, downgrade the claim to a labeled hypothesis or omit it; **do not add invented or loosely related citations**.
 5. Seek contrary or competing evidence when available. Mechanisms should not become a one-sided sequence of convenient positive findings.
-6. Make the narrative flow **local observed result → proposed economic channel → specific source-based evidence → what is/not verified here → conditional implication**. A brief transition may combine links; avoid repetitive templates and citation dumping.
+6. For an asserted mechanism connect the local observation to the channel, its source support and a conditional implication, stating any material limit once. A brief transition may combine links; avoid repetitive templates and citation dumping.
 
 **Which passages need outside citations?** The manuscript's **own computed findings** are supported by its verified tables/figures and normally do not need external citations for each sentence; mathematical definitions and a clearly marked author's inference are not automatically citation-required. Claims about **external empirical findings, specific economic channels, institutional settings, policy effectiveness, industry characteristics or contested theories** need appropriately matched support. In Results, prioritize study data and cite external literature only when making a substantive external claim; in Discussion, actively compare mechanisms with verified studies.
 
@@ -193,9 +201,9 @@ Load `references/data-empirical-framework-guide.md` for full authoring logic, ex
 
 **Two-part disclosure:** (a) what a typical reader should learn about the economy; (b) why this comparison—not merely the value or statistical definition—matters for the paper's research question. Explain how the finding modifies the substantive claim: persistence versus catch-up, relative progress versus absolute pressure, balanced versus concentrated contribution, heterogeneous growth configurations, or sensitivity of an economically relevant classification. Preserve genuine counterexamples and uncertainty rather than selecting only dramatic pairs.
 
-**Placement:** Results prioritize the study's own verified tables/figures and economical explanation of observed facts; keep untested production, energy, demographic and policy *mechanisms* for Discussion (with literature). Avoid repeating every equation, table row, map color, or technical robustness check. Explain a map's relevant economic geography only if the mapped variable supports it; maps alone do not demonstrate structural specialization or spatial spillovers. End with **one specific unanswered economic explanation**, without repeating it in several transitions.
+**Placement:** Results prioritize the study's own verified tables/figures and economical explanation of observed facts; keep untested production, energy, demographic and policy *mechanisms* for Discussion (with literature). Avoid repeating every equation, table row, map color, or technical robustness check. Explain a map's relevant economic geography only if the mapped variable supports it; maps alone do not demonstrate structural specialization or spatial spillovers. End with the finding and its economic significance. Add a handoff only when the paper addresses a further question in Discussion.
 
-**Mandatory Result subsection test:** Could a reader without the formulas answer (i) *what happened?*, (ii) *how large was it compared with what?*, (iii) *which units or periods differed, and is the example representative?*, (iv) *why does it change the economic assessment?*, and (v) *what does the paper not establish?* If a material answer is missing despite available data, assign `RESULTS_EXPOSITION_HOLD` and repair before polishing. This is a named sub-gate of `Economic interpretation: PASS/HOLD`; it does **not** change the existing three final status fields.
+**Mandatory Result subsection test:** Could a reader without the formulas answer (i) *what happened?*, (ii) *how large was it compared with what?*, (iii) *which units or periods differed, and is the example representative?*, (iv) *why does it change the economic assessment?*, and (v) *which scope conditions, if any, change the answer?* Check this internally. Do not require a disclaimer when the statement already has the right scope. If a material answer is missing despite available data, assign `RESULTS_EXPOSITION_HOLD` and repair before polishing. This is a named sub-gate of `Economic interpretation: PASS/HOLD`; it does **not** change the existing three final status fields.
 
 For full drafting logic, anti-patterns and transferable examples, read **`references/results-economic-comparison-guide.md`** when revising Results. Read it selectively; it is not a new external Skill.
 
@@ -240,21 +248,21 @@ Borrow from `iik1/academic_writing_skills` the **field baseline first, target-jo
 ## 8. Codex–Cursor workflow with TWO distinct quality gates
 
 1. **Scope and version lock + architecture:** Find latest approved manuscript/data; classify paper type and protected content; confirm language, requested section, output and no-change boundaries. For full-paper work, build the compact RQ-to-Conclusion map and identify each section's primary role before any rewriting. For local edits, do only the affected section/terminology checks.
-2. **Economic argument map FIRST:** Map each finding to phenomenon, **the most informative comparable magnitudes**, theoretical possibilities, actual evidence, sources, competing explanations and bounded implications (Section 2). For Results, create a short candidate-comparison ledger from approved tables before drafting. Mark holes; do not hide them with fluent prose.
+2. **Economic argument map FIRST:** Apply §1C to each proposition before filling applicable fields. Map each finding to phenomenon, **the most informative comparable magnitudes**, theoretical possibilities, actual evidence, sources, competing explanations and bounded implications (Section 2). For Results, create a short candidate-comparison ledger from approved tables before drafting. Mark holes; do not hide them with fluent prose.
 3. **Evidence/source verification:** Build the v2.1 claim-to-source ledger for **each important Discussion mechanism**, verify original passages and final calculation tables, assess direct relevance and scope, and avoid reusing citations copied from earlier LLM output without checking.
 4. **Draft or targeted revision:** Apply the Section Role Contract and its preceding/following handoff; write around the research question; preserve approved empirical conclusions unless the researcher authorizes a scientific revision. For Introduction/Literature Review work, apply the question–answer–contribution map and literature relation matrix from `references/introduction-literature-argument-guide.md`; identify legacy robustness-as-hypothesis issues without silently modifying approved downstream sections. **For Data/Empirical Framework work**, load `references/data-empirical-framework-guide.md`, prepare a compact variable–formula–meaning–source map and confirm where essential technical details remain reproducible.
 5. **Economics + literature gate — Lead check:** For Introduction, does the question go beyond identities/method lists, and does the verified contribution answer it? For Literature Review, are major studies compared on findings, study objects and limitations, with a justified marginal contribution? Are robustness and sensitivity checks unnumbered and subordinate rather than treated as independent hypotheses? For Data/Empirical Framework, are sample and sources concise but accurate; are the formula, interpretation, source match, units and classification boundaries complete, without incidental software/provenance narration? For Results, did the agent select and validate a representative, informative economic comparison (or document why none applies), rather than merely enumerate statistics? Does each key Results/Discussion segment explain substantive meaning, not only method and numerical sensitivity? Does every important Discussion mechanism have suitably placed, verified direct evidence (normally 1–2 per distinct claim or 1–3 complementary works per channel cluster), or an explicitly downgraded evidence status? If not, revise or HOLD **before language polishing**.
-6. **Anti-Defensive-Writing Pass 1:** Revise the current full draft and log actual changes; preserve limitations and epistemic labels.
+6. **Anti-Defensive-Writing Pass 1:** Name the specific evidentiary obligation behind every downgrade. Revise the current full draft and log actual changes; preserve limitations and epistemic labels.
 7. **Independent Cursor economics referee via REAL ACP:** For Introduction/Literature work, Cursor must inspect the actual frozen Results/Discussion (not only the abstract), the closest source studies, and the question–answer–contribution and literature matrices; independently judge whether the contribution is incremental rather than a list of methods, whether literature synthesizes findings, and whether sensitivity is incorrectly numbered as a hypothesis. For Data/Methods revision, Cursor independently checks actual equations, variable definitions, method-source fit, classification edges, data/figure movement and downstream results, returning `DATA_METHODS_EXPOSITION: PASS/HOLD`. Cursor also reads relevant source, Results, **the candidate-comparison ledger and its raw-input arithmetic**, Discussion and mechanism evidence. Must raise specific `ECONOMIC_INTERPRETATION`, `MECHANISM_CITATION`, `COMPETING_MECHANISMS`, `LITERATURE_FIT`, `POLICY_PROPORTIONALITY` concerns alongside numeric, causal, and prose checks. Require concrete paragraph locations and verification coverage. Do not fabricate independent work.
 8. **Codex adjudication:** Resolve Critical/Major issues with evidence and tracked actual changes. Disagreement persists as a documented limitation or HOLD, not automatic PASS.
-9. **Anti-Defensive-Writing Pass 2:** Review the *revised* manuscript, independently from Pass 1; cut repeated cautions and mechanical prose without weakening scientific boundaries.
+9. **Anti-Defensive-Writing Pass 2:** Recheck every caveat against the original proposition after adjudication. Reinstate any measurement, adverse result or material condition lost during polishing. Review the *revised* manuscript, independently from Pass 1; cut repeated cautions and mechanical prose without weakening scientific boundaries.
 10. **Final dual gate:** For whole manuscripts first confirm every central RQ is closed by actual Results, economically interpreted in Discussion and answered in Conclusions, and that section roles and global terminology (including embedded graphics) are coherent. Report **Scientific integrity status** and **Economic interpretation status** separately. Only `FINAL PASS` when both pass, claim-level mechanism citation support passes, source/citation consistency passes, and real ACP evidence exists. Otherwise `PASS WITH DISCLOSED LIMITATIONS` when nonblocking issues remain, or `HOLD` for material gaps.
 
 **Non-writing tasks:** Pure data/source audits do not need the two prose passes; apply numerical/source integrity requirements and record why writing requirements are inapplicable.
 
 ## 9. Mandatory independent economics-referee questions
 
-Cursor must answer, with passage references:
+For a substantive independent review, first adjudicate the actual claim with §1C. Require page or table evidence for both overclaiming and unjustified downgrading. Answer the applicable questions below with passage references. A separate role or task is not authorization to share a manuscript.
 
 - What is the one-sentence economic question and what does the article establish? Which meaningful uncertainty remains after accounting definitions or indicator arithmetic are known?
 - Does the Introduction promise a causal/policy answer not delivered by the actual design? Is 'using several methods on a common dataset' claimed as novelty without naming the new economic insight compared with closest research?
@@ -282,6 +290,7 @@ Minimum for a substantial draft/revision: final manuscript section, **the Result
 
 For nuanced instructions and examples, read **only when relevant**:
 
+- [Claim–evidence alignment](references/claim-evidence-alignment.md) — match the quantifier and scope to the appropriate evidence and avoid unnecessary caveats.
 - `references/manuscript-architecture-and-section-boundaries.md` — **v2.5 conditional** paper type, full-RQ argument closure, section role contract, paragraph function, global terms and embedded-figure text; use light mode for local edits.
 - `references/data-empirical-framework-guide.md` — **v2.4 Data/Methods-only** data provenance, concise equations, economic interpretation, supplementary identities, figure placement and reviewer checklist.
 - `references/introduction-literature-argument-guide.md` — **v2.3 Introduction/Literature-only** research-question validity, prior-work contribution positioning, literature synthesis, hypothesis taxonomy, and independent Cursor test.

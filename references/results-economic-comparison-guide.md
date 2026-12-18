@@ -2,13 +2,17 @@
 
 This is a **Results-only**, transferable writing and review guide. Read when drafting/revising empirical Results, not automatically for Discussion. It consolidates the existing `social-science-writing-gate` principles rather than installing or copying a new Skill.
 
+## Before interpreting a comparison
+
+Use [claim–evidence alignment](claim-evidence-alignment.md) before grading support. A verified observed exception or count may close the entire claim. Distinguish growth from levels and a correct ordering from error size. Keep a question for Discussion only if it follows from the paper's aims. Avoid adding a defensive final sentence about an unasked causal or population claim.
+
 ## v2.5 cross-section extension: immediate meaning versus explanation
 
 Results can explain the **immediate economic meaning** of directly observed numbers (size, comparator, time frame, classification versus continuous change). It should not claim *why* an industrial, policy, technological or behavioral channel occurred without source-specific evidence and an appropriate design; transfer mechanism comparison to Discussion. Before finalizing, align each main RQ/Hn with an actual result paragraph and a table/figure, then leave a clear economic question for Discussion. Do not mechanically recount every row or copy a Discussion paragraph into Results. For whole-paper closure checks consult `manuscript-architecture-and-section-boundaries.md` as needed.
 
 ## rc2. Results handoff to economic discussion
 
-For each headline finding, retain one concrete economic contrast with correctly scoped units (groups, city levels, year ranges, changes or composition of an aggregate). Interpret directly what the number says but **record the unresolved economic question** for Discussion rather than importing an unmeasured explanation now. Before finishing Results, pass a 1–2 sentence handoff to Discussion: observed contrast, economic interpretation needing external evidence, and any measurement boundary that changes the claim. This is a drafting discipline, not an additional test or paper-specific template.
+For each headline finding, retain one concrete economic contrast with correctly scoped units (groups, city levels, year ranges, changes or composition of an aggregate). Explain what the number means for the stated question. Flag a follow-up for Discussion only if the manuscript pursues it.
 
 ## 1. Why this exists
 
@@ -104,7 +108,7 @@ Before approving Results, Cursor should inspect draft paragraph(s), approved fin
 3. **Comparison:** Has an important, valid and available magnitude/ratio/benchmark been omitted? If none is suitable, record that fact without manufacturing one.
 4. **Sample context:** Do city/group examples illuminate rather than replace full-sample evidence? Are counterexamples and edge cases retained?
 5. **Meaning:** Does the text explain what the empirical result means economically, without inferring a causal mechanism it did not test?
-6. **Display economy:** Is the table/figure used to support a finding rather than mechanically narrated, and does the subsection end with one useful handoff to Discussion?
+6. **Display economy:** Is the table/figure used to support a finding rather than mechanically narrated, and is any handoff to Discussion necessary?
 
 Report exact passage, source table/cells, revised wording and Critical/Major/Minor severity. If the text is numerically correct but omits a reader-critical available comparison, return `RESULTS_EXPOSITION_HOLD` for substantive rewrite, nested under `Economic interpretation: HOLD`. Do not hold a draft merely because it lacks a decorative ratio. A concise, complete Results subsection is acceptable.
 

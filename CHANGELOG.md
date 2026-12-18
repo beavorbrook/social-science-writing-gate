@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.5.0-rc5 — local candidate
+
+Match sufficiency to the actual proposition. Separate evidence type, support, stability, and editorial acceptance. Preserve the rc4 contribution and rc3 comparison checks.
+
 ## v2.5.0-rc4 — isolated pilot
 
 Single behavior change: distinguish the predecessor’s measured outcome, the current measure and its broader economic relevance when writing the contribution.

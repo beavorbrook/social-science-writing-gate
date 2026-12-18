@@ -1,6 +1,6 @@
-# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc4
+# Social Science Writing Gate — Whole-Manuscript Economics v2.5.0-rc5
 
-Current rc4 delta: see Contribution scope in the Introduction guide; the rc3 table-comparison guidance is retained. Prior release notes below describe inherited material.
+Current local update: [Claim–evidence alignment](references/claim-evidence-alignment.md). The rc4 predecessor and rc3 table comparisons remain in force. Older release notes document the inherited package.
 
 An orchestration **Codex Skill** for empirical economics, environmental/energy economics, regional economics, and social-science writing. It coordinates established research Skills instead of copying all their code or documentation.
 
@@ -56,7 +56,7 @@ No installation or publication is represented by this candidate.
 
 ## Install
 
-**Pilot only:** Install this archive in an isolated, explicitly addressed directory; the active stable v2.3.0 installation and GitHub `main` must remain unchanged. See [INSTALL.md](INSTALL.md) for the reversible test. Do not create duplicate active installations.
+Test in isolation first. See [INSTALL.md](INSTALL.md) for reversible local use.
 
 ## Files
 

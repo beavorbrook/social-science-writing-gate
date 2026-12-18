@@ -2,6 +2,10 @@
 
 **Purpose.** Help an economics or environmental-economics manuscript pose a consequential answerable economic question, state its actual marginal contribution, and synthesize source-verified prior empirical findings. This is a **writing/independent-review reference**, not an econometric prescription, additional dependency, or replacement for the installed official literature validators. Use with existing `SKILL.md` and the approved manuscript.
 
+## Before assigning a hypothesis
+
+Distinguish a possibility from a directional tendency, a universal prediction, and a causal channel. Specify the comparator and scope in the derivation. Use [claim–evidence alignment](claim-evidence-alignment.md) to separate support for the proposition from the ability of a benchmark to reduce errors. Distinguish ex post patterns from preregistered predictions.
+
 ## v2.5 cross-section extension: closest-literature chain and contribution handoff
 
 Before editing an Introduction, inspect the actual approved Results and Conclusions: do they answer the question being promised? Use a *closest-studies comparison* with each study's substantive finding, object, period, measurement boundary, design and what remains unanswered. Synthesize agreements and substantive differences **before** claiming a gap; a later study period, smaller geography or combination of established methods alone is not a knowledge contribution. Begin from a concrete economic phenomenon when appropriate, and close the Introduction primarily with incremental understanding, brief design and an optional roadmap. A restrained key-result preview is allowed by author/journal preference; never require a fixed number of paragraphs or ban all results from Introduction.

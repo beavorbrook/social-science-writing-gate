@@ -1,3 +1,7 @@
+# v2.5.0-rc5 local validation
+
+Use previously unseen cases with predeclared outcomes. Pair the same records with possibility, universality, stable association, prediction and causation claims. Include changed denominators, ties, a null result and conflicting sign/size tests. Evaluate the verdict and proposed wording for each claim. Require both retention of a supported finding and rejection of unsupported extensions. Run one independent transfer exercise outside the motivating domain. Local checks do not establish superiority over rc4 or stable release readiness.
+
 # v2.5.0-rc4 targeted revalidation
 
 Compare rc3 with rc4 on the same fresh enterprise case; independent reviewers assess contribution scope from frozen source and outcome definitions. Preserve blind drafts, predeclared criteria and review receipts. Earlier test plans follow.
